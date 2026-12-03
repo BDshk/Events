@@ -13,13 +13,28 @@ namespace Events.Code
         { lightNumber = num; }
         public void LampBurnedOut()
         {
+            lightState = false;
+            Console.WriteLine($"Лампа {lightNumber} перегорела");
+            BurnedOut();
         }
 
         public void WhenKeyTurnedOn()
         {
+            if (lightState)
+            {
+                Console.WriteLine($"Лампа {lightNumber} загорелась");
+            }
+            else
+            {
+                Console.WriteLine($"Лампа {lightNumber} перегоревшая");
+            }
         }
         public void WhenKeyTurnedOff()
         {
+            if (lightState)
+            {
+                Console.WriteLine($"Лампа {lightNumber} погасла");
+            }
         }
     }
 }
