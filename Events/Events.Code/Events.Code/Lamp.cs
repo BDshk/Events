@@ -11,5 +11,15 @@ namespace Events.Code
         public bool lightState { get; set; } = true;
         public Lamp(int num)
         { lightNumber = num; }
+        public void LampBurnedOut()
+        {
+        }
+
+        public void WhenKeyTurnedOn()
+        {
+        }
+        public void WhenKeyTurnedOff()
+        {
+        }
     }
 }
