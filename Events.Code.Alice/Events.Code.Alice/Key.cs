@@ -19,5 +19,10 @@ namespace Events.Code.Alice
             Console.WriteLine("Ключ замкнут");
             TurnedOn();
         }
+        public void KeyTurnedOff()
+        {
+
+        }
+
     }
 }
