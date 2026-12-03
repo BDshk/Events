@@ -9,5 +9,7 @@ namespace Events.Code
         public event EventHandler BurnedOut;
         public int lightNumber { get; set; }
         public bool lightState { get; set; } = true;
+        public Lamp(int num)
+        { lightNumber = num; }
     }
 }
