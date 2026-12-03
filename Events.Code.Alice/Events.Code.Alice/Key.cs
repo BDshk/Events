@@ -15,6 +15,9 @@ namespace Events.Code.Alice
 
         public void KeyTurnedOn()
         {
+            keyState = true;
+            Console.WriteLine("Ключ замкнут");
+            TurnedOn();
         }
     }
 }
