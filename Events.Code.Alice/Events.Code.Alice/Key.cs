@@ -12,5 +12,9 @@ namespace Events.Code.Alice
 
         public event EventHandler TurnedOn;
         public event EventHandler TurnedOff;
+
+        public void KeyTurnedOn()
+        {
+        }
     }
 }
